@@ -2,7 +2,7 @@
 
 A small, complete MVP for organizing a job search. Track applications, interviews, and follow-ups in English or Arabic. Open the app without signing up; data stays in your browser.
 
-**Live demo:** https://midowalaa099-commits.github.io/JobTrack/
+**Live demo:** https://mohamed-walaa-zain.github.io/JobTrack/
 
 ## What it does
 
